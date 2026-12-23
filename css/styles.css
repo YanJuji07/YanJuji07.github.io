@@ -240,3 +240,11 @@ button:hover {
     transform: rotate(-2deg) scale(1.03);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    display: inline;
+    margin-top: 0;
+    margin-left: 5px;
+    font-weight: normal;
+}
